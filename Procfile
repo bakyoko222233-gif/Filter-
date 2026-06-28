@@ -1,1 +1,1 @@
-worker: python bot_tracker.py
+web: python bot.py
